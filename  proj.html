@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="container">
+        <h1 id="mainTitle">Welcome!</h1>
+        <p class="info">This is a paragraph.</p>
+        <p class="info">This is another paragraph.</p>
+        <div>Some content inside a div.</div>
+      </div>
+    <script>
+        const h1El = document.getElementById('mainTitle');
+    
+    const pelement = document.getElementsByClassName('info');
+
+    const fdiv = document.querySelector('div');
+    
+
+      const parentNode = h1El.parentNode;
+
+      const child = parentNode.childNodes;
+
+      const fchild = parentNode.firstChild;
+
+      const lchild = parentNode.lastChild;
+
+      const nextSibling = h1El.nextSibling;
+
+      const prevsib = h1El.previousSibling;
+
+      console.log(h1El);
+      console.log(pelement);
+      console.log(fdiv);
+      console.log(parentNode);`~
+      console.log(child);
+      console.log(fchild);
+      console.log(lchild);
+      console.log(nextSibling);
+      console.log(prevsib);
+
+    </script>
+    
+    
+</body>
+</html>
