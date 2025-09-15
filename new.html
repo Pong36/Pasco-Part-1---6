@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function welcomeLibrary(name) {
+            console.log("Welcome to the library " + name + " !");
+        }
+
+        //task 2
+        function booksInShelf() {
+            let fiction = 10;   
+            let nonFiction = 7;
+            let totalBooks = fiction + nonFiction;
+            console.log("Total books in shelf: " + totalBooks);
+        }
+
+        //task 3
+        welcomeLibrary("Steve");
+        booksInShelf();
+
+        // Part 2
+        function borrowBook(title = "Untitled Book", days) {
+            console.log("Borrowed " + title + " for " + days + " days.");
+        }
+       borrowBook("Yes Sir!!!", 1);
+        borrowBook("Yes", 2);
+        borrowBook(undefined, 5);
+
+        //Part 3
+        function lateFee(daysLate) {
+            return daysLate * 2;
+        }
+
+        let fee = lateFee(5);
+        console.log("Late fee for : " + fee);
+
+        function isOverdue(daysBorrowed) {
+            return daysBorrowed > 14;
+        }
+
+        console.log("Is 10 days overdue? " + isOverdue(10));
+        console.log("Is 20 days overdue? " + isOverdue(20));
+
+        //Part 4
+        function multiplyPages(pagesPerDay, days) {
+            return pagesPerDay * days;
+        }
+        function readingProgress(pagesPerDay, days) {
+            let pagesRead = multiplyPages(pagesPerDay, days);
+            if (days >= 6) {
+            pagesRead += 15;
+            }
+            return pagesRead;
+        }
+
+        let progress = readingProgress(30, 5);
+        console.log("Total pages read: " + progress);
+
+        //PART 5
+        var libraryName = "City Library";
+
+        function printLibrary() {
+            console.log(libraryName);
+            let section = "History";
+            console.log(section);
+        }
+
+        printLibrary();
+
+        //paRT 6
+        console.log("Library add:", libraryAddress);
+        var libraryAddress = "My Town";
+        console.log("Library address :", libraryAddress);
+    
+    </script>
+</body>
+</html>
